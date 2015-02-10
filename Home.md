@@ -3,6 +3,7 @@ The JBEM Standard Development Environment is a Fedora 21 based VM that can be us
 
 ## Table of Contents
 - [Architecture](https://github.com/jbemcop/std-dev-env/wiki/)
+- [How to Setup the VM](https://github.com/jbemcop/std-dev-env/wiki/Setup)
 - [How to Build the VM](https://github.com/jbemcop/std-dev-env/wiki/Building)
 - [How to Run the VM](https://github.com/jbemcop/std-dev-env/wiki/Running)
   - [Using Virtual Box](https://github.com/jbemcop/std-dev-env/wiki/RunWithVirtBox)
