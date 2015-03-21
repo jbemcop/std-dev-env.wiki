@@ -7,7 +7,6 @@ Follow the instructions below for building the VM.
       - Extract the contents of the Packer zip to `/opt/packer`
       - Add `/opt/packer` to your PATH environment variable
     - [VirtualBox v4.3.20 or Greater](https://www.virtualbox.org/wiki/Downloads)
-    - [Vagrant v1.7.2 or Greater](https://www.vagrantup.com/downloads.html)
   - Modify the Configuration Properties in `<SRC_ROOT>/setup/config.properties` to meet your needs
   - Change to `<SRC_ROOT>/packer` directory
   - Run `packer build fedora-20-x86_64.json`
