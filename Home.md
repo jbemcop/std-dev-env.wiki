@@ -8,6 +8,6 @@ The JBEM Standard Development Environment is a Fedora 21 based VM that can be us
 - [How to Run the VM](https://github.com/jbemcop/std-dev-env/wiki/Running)
   - [Using Virtual Box](https://github.com/jbemcop/std-dev-env/wiki/RunWithVirtBox)
   - [Using Vagrant](https://github.com/jbemcop/std-dev-env/wiki/RunWithVagrant)
-- [VM Defaults](https://github.com/jbemcop/std-dev-env/wiki/Defaults)
+- [Using the VM](https://github.com/jbemcop/std-dev-env/wiki/Using)
 - [FAQ](https://github.com/jbemcop/std-dev-env/wiki/FAQ)
 - [Vagrant 101](https://github.com/jbemcop/std-dev-env/wiki/Vagrant101)
