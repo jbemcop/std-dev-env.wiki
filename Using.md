@@ -1,5 +1,5 @@
-# VM Defaults
-The following page contains the default information for the VM that is created.
+# Using the VM
+The following page contains information for using the VM along with all of the system defaults.
 
 ## User Accounts
 
