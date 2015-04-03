@@ -8,6 +8,7 @@ Follow the instructions below for building the VM.
       - Add `/opt/packer` to your PATH environment variable
     - [VirtualBox v4.3.20 or Greater](https://www.virtualbox.org/wiki/Downloads)
  - Modify the Configuration Properties in `<SRC_ROOT>/setup/config.properties` to meet your needs
+ - Download JBDS 7.1.1.GA Installer and add to `<SRC_ROOT>/setup/fileToCopy/productInstallers`
  - Change to `<SRC_ROOT>/packer` directory
  - Run `packer build fedora-20-x86_64.json`
    - The Fedora ISO is upwards of 4gb in size and as a result may take awhile to download.
