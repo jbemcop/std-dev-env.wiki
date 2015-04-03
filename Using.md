@@ -11,6 +11,9 @@ The following page contains information for using the VM along with all of the s
 
 Note: The `jbemuser` account will not be created if you modified the `vm_user` property in the `config.properties` file.
 
+## Migration Tools
+JBDS, Windup, and Windride are all added to the VM by default. WindRide and Windup are both located in `/home/jbemuser/installers` and JBDS is installed into `/opt/jboss/jbdevstudio_7.1.1.GA`.
+
 ## Configured Maven Repositories
 The following Maven repositories are automatically configured in your maven settings.xml file when the VM is built.
 
